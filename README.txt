@@ -1,0 +1,7 @@
+PANDUAN — NOTEBOOK HEATWAVE JAWA 1996–2025
+
+URUTAN RUN ALL 01_Tmax_Heatwave_Jawa.ipynb
+02_UTCI_Heatwave_Jawa.ipynb
+03_Perbandingan_Tmax_UTCI_Jawa.ipynb
+04_Perbandingan_6_Provinsi_Jawa.ipynb
+05_Sensitivitas_Spasial_Tmax_UTCI.ipynb
